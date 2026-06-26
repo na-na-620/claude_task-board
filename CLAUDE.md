@@ -10,6 +10,32 @@ Claude Code が使用するプロジェクト固有の設定・ルールドキ�
 
 https://github.com/na-na-620/claude_task-board.git
 
+## デプロイ先
+
+https://na-na-620.github.io/claude_task-board/
+
+`main` へのプッシュで GitHub Actions が自動ビルド＆デプロイする。
+
+## 技術スタック
+
+| 種別 | 採用技術 |
+|---|---|
+| UIフレームワーク | React 19 |
+| ビルドツール | Vite 8 |
+| スタイリング | プレーンCSS（フレームワークなし） |
+| 状態管理 | React `useState`（ローカル状態のみ） |
+| 永続化 | `localStorage` |
+| リンター | oxlint |
+| デプロイ | GitHub Pages（GitHub Actions 経由） |
+
+## コンポーネント命名規約
+
+- **ファイル名**: PascalCase（例: `App.jsx`, `TaskItem.jsx`）
+- **コンポーネント関数名**: PascalCase（例: `function App()`）
+- **CSSクラス名**: kebab-case（例: `.task-list`, `.delete-btn`, `.input-row`）
+- **現構成**: `App.jsx` 1ファイルに全ロジックを集約（単一コンポーネント）
+  - 機能が増えてコンポーネントを分割する際は `src/components/` ディレクトリを作成する
+
 ## Git 運用ルール
 
 ### 基本方針
