@@ -6,6 +6,10 @@ Claude Code が使用するプロジェクト固有の設定・ルールドキ�
 
 タスク管理ボードアプリケーション。
 
+## リポジトリ
+
+https://github.com/na-na-620/claude_task-board.git
+
 ## Git 運用ルール
 
 ### 基本方針
